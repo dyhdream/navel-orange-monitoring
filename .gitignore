@@ -68,3 +68,25 @@ application-dev.yml
 .reasonix/
 .mimocode/
 .deepseek/
+
+# Local/IDE config
+project.config.json
+project.private.config.json
+*.bak
+
+# Demo/test files
+batch_results.json
+pull.sh
+start-dev.*
+map-demo.html
+rag-test.html
+video-demo.html
+qwen3_demo.py
+test_rag.py
+parse_pdf.py
+
+# Duplicate frontend
+src/
+
+# AI tools
+AGENTS.md
