@@ -63,3 +63,8 @@ server-code.md
 *.log
 application-dev.yml
 *.bak
+
+# AI coding tools
+.reasonix/
+.mimocode/
+.deepseek/
